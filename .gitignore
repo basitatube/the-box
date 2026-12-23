@@ -1,0 +1,8 @@
+.chrome*/
+stills/
+/*.mp4
+node_modules/
+__pycache__/
+*.npz
+*.ttf
+*.log
