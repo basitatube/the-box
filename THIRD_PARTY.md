@@ -7,4 +7,4 @@
 
 The original GNM model and font files are not included. To rebuild from them, put `gnm_body.npz` and `Archivo.ttf` in `tools/` and run the scripts from there. They need Python with numpy, scipy, fonttools, mapbox_earcut and fast_simplification.
 
-The voice, music and sound effects in `film/the-box-720p.mp4` were made on Higgsfield. They are included only as part of the finished film.
+The voice, music and sound effects in the two videos in `film/` were made on Higgsfield. They are included only as part of the finished film.

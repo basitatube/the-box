@@ -6,9 +6,9 @@
 
 A 60-second 3D film about an AI, written and drawn in code by **Claude Opus 5.6**.
 
-[![Watch the film](docs/preview.gif)](film/the-box-720p.mp4)
+[![Watch the film](docs/preview.gif)](film/the-box.mp4)
 
-[**▶ Watch the film with sound**](film/the-box-720p.mp4)
+[**▶ Watch the film with sound**](film/the-box.mp4) · [Download in better quality](https://github.com/basitatube/the-box/raw/main/film/the-box-720p.mp4)
 
 `60 seconds` · `1080p60 render` · `WebGL2` · `no video model` · `no stock footage`
 
