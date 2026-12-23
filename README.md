@@ -92,3 +92,7 @@ Make it good enough to impress someone who does this for a living. Keep renderin
 - **Technique inspiration:** [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)
 
 See [THIRD_PARTY.md](THIRD_PARTY.md) for details.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The body meshes and letter shapes keep their own licences, listed in [THIRD_PARTY.md](THIRD_PARTY.md). The finished film, its sound and the images in `docs/` are not covered by MIT.
